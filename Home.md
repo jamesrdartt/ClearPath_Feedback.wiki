@@ -28,3 +28,11 @@ ClearPath Feedback is a community driven feedback platform designed to help univ
 1. **Transparency:** Ensure feedback is visible and traceable from submission to completion.
 2. **Engagement:** Empower users by letting them participate in organizational decision making.
 3. **Efficiency:** Help administrators identify top priorities through upvote based ranking and data analytics.
+
+## **Navigation**
+* **Overview** - Project purpose, description, and technologies used.
+* **UX Flow** - App flow and wireframes for login, onboarding, feedback, and profile screens.
+* **Architecture** - High level system design and Firebase integration.
+* **Backend Services** - API and database interactions.
+* **Metrics** - Key engagement and performance metrics.
+* **Database Schema** – Firestore data structure and relationships.
