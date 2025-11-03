@@ -16,3 +16,10 @@ ClearPath Feedback is a community driven feedback platform designed to help univ
 * **Anonymity:** Optional anonymous feedback ensures users can express honest opinions safely.
 * **Analytics Dashboard:** Admins can visualize feedback trends and engagement metrics.
 * **Cross-Context Utility:** Designed to support both educational and workplace environments.
+
+**## Technology Stack**
+* **Frontend:** FlutterFlow
+* **Backend:** Firebase & Firestore
+* **Hosting:** Firebase Hosting
+* **Version Control:** GitHub
+* **Documentation:** GitHub Wiki
