@@ -29,7 +29,7 @@ ClearPath Feedback is a community driven feedback platform designed to help univ
 2. **Engagement:** Empower users by letting them participate in organizational decision making.
 3. **Efficiency:** Help administrators identify top priorities through upvote based ranking and data analytics.
 
-## **Navigation**
+## **[Navigation](https://github.com/jamesrdartt/ClearPath_Feedback/wiki/UX-Flow)**
 
 ## **Vision**
 We believe feedback should drive real change. ClearPath Feedback bridges the gap between users and decision makers, transforming isolated suggestions into measurable actions.
