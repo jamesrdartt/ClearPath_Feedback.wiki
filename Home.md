@@ -23,3 +23,8 @@ ClearPath Feedback is a community driven feedback platform designed to help univ
 * **Hosting:** Firebase Hosting
 * **Version Control:** GitHub
 * **Documentation:** GitHub Wiki
+
+## **Project Goals**
+1. **Transparency:** Ensure feedback is visible and traceable from submission to completion.
+2. **Engagement:** Empower users by letting them participate in organizational decision making.
+3. **Efficiency:** Help administrators identify top priorities through upvote based ranking and data analytics.
